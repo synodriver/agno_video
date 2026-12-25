@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agno-video"
+version = "0.3.0"
+description = "Local video sampling and multimodal tools for Agno agents using PyAV"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno>=3.1.10,<3.2",
+    "av>=19.1.0,<20",
+    "openai>=2.26.0,<3",
+    "Pillow>=10",
+]
+
+[tool.setuptools]
+packages = ["agno_video"]
+include-package-data = false
+
+[tool.ruff]
+line-length = 110

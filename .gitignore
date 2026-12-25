@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.idea/
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+*.mp4
+*.mov
+*.mkv
+*.webm
